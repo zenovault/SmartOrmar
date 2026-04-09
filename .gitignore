@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+backend/smartormar.db
+backend/storage/wardrobe/*
+backend/storage/shop/*
+!backend/storage/wardrobe/.gitkeep
+!backend/storage/shop/.gitkeep
+node_modules/
+dist/
+.env
